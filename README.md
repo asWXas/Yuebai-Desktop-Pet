@@ -2,23 +2,27 @@
 
 一条会抱着月亮打盹的小白龙。右键点她，可以换表情、打开聊天框，或让她陪你工作。
 
-**[下载安装包 · Ubuntu 26.04 amd64](https://github.com/asWXas/Yuebai-Desktop-Pet/releases/download/v0.9.2-preview1/yuebai_0.9.2-preview1_amd64.deb)**　·　[版本与校验文件](https://github.com/asWXas/Yuebai-Desktop-Pet/releases)
+**[下载预览版 2 · Ubuntu 26.04 amd64](https://github.com/asWXas/Yuebai-Desktop-Pet/releases/download/v0.9.2-preview2/yuebai_0.9.2-preview2_amd64.deb)**　·　[历史版本](https://github.com/asWXas/Yuebai-Desktop-Pet/releases)
 
 仅提供编译版和使用说明。请选择 Releases 里的 `.deb` 文件。GitHub 自动生成的 Source code 压缩包只包含仓库文档。
 
-## 安装与启动
+## 预览版 2 更新
 
-下载下方的 `yuebai_0.9.2-preview1_amd64.deb`。适用于 Ubuntu 26.04 的 Intel / AMD 64 位桌面系统，需要系统 Python 3.14 和 Universe 软件源。
+挥手时袖口跟随手腕，切换动作时减少重影。右键打开「桌面探索」试试爬窗和趴窗，空间不足时月白会抱月小睡。[查看补丁说明与测试结果](https://github.com/asWXas/Yuebai-Desktop-Pet/releases/tag/v0.9.2-preview2)
+
+## 安装与升级
+
+升级前请先右键退出月白。下载上方的 `yuebai_0.9.2-preview2_amd64.deb`。适用于 Ubuntu 26.04 的 Intel / AMD 64 位桌面系统，需要系统 Python 3.14 和 Universe 软件源。
 
 在下载目录打开终端，安装时 APT 会一并处理依赖。
 
 ```sh
-sudo apt install ./yuebai_0.9.2-preview1_amd64.deb
+sudo apt install ./yuebai_0.9.2-preview2_amd64.deb
 ```
 
 在应用列表搜索「月白」启动。右键选择「和月白聊天」，试试「先转两个圈，然后跳舞，最后给我鞠个躬」。默认离线，在线模型需自行配置。Wayland 下窗口定位和停靠可能受限。
 
-SHA-256  `0ef27d12ea51609bc637cfb0227824ec121876790ab74f86be99ce2b6bf7d034`
+SHA-256  `83139a0b20e06d7494baec5f042025bd914fd86c2ad73423089a170d438ef7b3`
 
 ## 试着和她说
 
